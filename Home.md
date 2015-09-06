@@ -12,7 +12,7 @@ The Communication is working, the Client receives all the available songs from t
 
 ## Additional Information
 I've developed the Project on Linux, and tested the Client on Android and Linux and the Server only on Linux.
-For it to properly work some modifications need to be done.
+For it to properly work on Windows some modifications need to be done.(Perhaps in the future I will do them myself and make a compiler switch for them).
 
 ## Next steps
 For the moment I would like to make a more pragmatic style of communication and clean the code a bit.
